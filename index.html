@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>STUDENT FORM</h1>
+        <table id="inputTable">
+            <tr>
+                <th>Name</th>
+                <td><input type="text" id="nameIn"></td>
+            </tr>
+            <tr>
+                <th>Age</th>
+                <td><input type="number" id="ageIn"></td>
+            </tr>
+            <tr>
+                <th>Gender</th>
+                <td>
+                    <input type="radio" name="gender" id="male" value="male"><label for="male">Male</label>
+                    <input type="radio" name="gender" id="female" value="female"><label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <th>Course</th>
+                <td>
+                    <select id="courseIn">
+                        <option value="Python">Python</option>
+                        <option value="JAVA">JAVA</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="C">C</option>
+                        <option value="C++">C++</option>
+                        <option value="C#">C#</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td><input type="email" id="emailIn"></td>
+            </tr>
+            <tr style="padding: none;">
+                <td colspan="2"><input type="button" value="Save" onclick="save()" id="save"></td>
+            </tr>
+        </table><br>
+        <br><br>
+
+        <table id="outputTable">
+            <tr>
+                <th>NAME</th><th>AGE</th><th>GENDER</th><th>COURSE</th><th>EMAIL</th><th>ACTION</th>
+            </tr>
+        </table>
+
+        <script src="script.js"></script>
+    </body>
+</html>

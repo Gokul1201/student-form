@@ -1,0 +1,24 @@
+* {
+    text-align: center;
+    justify-items: center;
+    font-family: Calibri;
+}
+table,tr,th,td {
+    border: 2px solid gray;
+    border-collapse: collapse;
+}
+th {
+    padding: 3px;
+}
+#save {
+    background-color: rgb(43, 184, 255);
+    margin: 0px;
+    width: 100%;
+    border: 1px solid black;
+    font-weight: bold;
+}
+.delete {
+    background-color: red;
+    color: white;
+    border: 1px solid black;
+}
